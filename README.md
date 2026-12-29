@@ -43,44 +43,40 @@ This repository is intended solely to demonstrate the technical implementation, 
 
 ## Project Screenshots
 
-The following screenshots demonstrate the Business Intelligence dashboards and CRM-integrated automated reporting system.
-
-All screenshots contain anonymized branding, fictional employee names and synthetic performance data to maintain business confidentiality.
+> All images are illustrative mockups using fictional agent names and synthetic performance data. No confidential organizational information is disclosed.
 
 ### 1. Agent Performance Leaderboard
 
 Displays the top five performing agents based on sales performance, alongside bookings, meetings and attendance metrics.
 
-![Agent Performance Leaderboard](screenshots/leaderboard.png)
+![Agent Performance Leaderboard](leaderboard.png)
 
 ### 2. Agent Performance Overview
 
 Provides a consolidated view of sales, bookings, attendance, performance targets and overall employee performance.
 
-![Agent Performance Overview](screenshots/overview.png)
+![Agent Performance Overview](overview.png)
 
 ### 3. Comparative Performance Analytics
 
-Enables historical performance analysis and head-to-head comparisons between individual agents.
+Demonstrates comparative analysis of agent performance and historical business metrics.
 
-![Performance Comparison](screenshots/comparison.png)
+![Performance Comparison](comparison.png)
 
-### 4. Meeting Performance Analytics
+### 4. Detailed Agent Performance Analytics
 
-Tracks total meetings, client meetings, briefings and other meeting activities.
+Tracks sales, bookings, meetings, attendance and target achievement.
 
-![Meeting Analytics](screenshots/meetings.png)
+![Detailed Agent Analytics](meetings.png)
 
-### 5. CRM-Integrated Reporting Interface
+### 5. CRM-Integrated Reporting Workflow
 
-Provides dynamic agent selection, period-based filtering, KPI monitoring and report export functionality.
+Demonstrates automated reporting through CRM selection, database integration and KPI processing.
 
-![CRM Reporting Interface](screenshots/crm-interface.png)
+![CRM Reporting Interface](crm-interface.png)
 
 ### 6. Automated PDF Performance Report
 
-Demonstrates automated generation of structured performance reports, including booking metrics, meeting performance, target achievement and overall performance assessment.
+Demonstrates structured performance reporting, including booking metrics, meeting performance, target achievement and overall performance assessment.
 
-![PDF Performance Report](screenshots/pdf-performance.png)
-
-![PDF Performance Assessment](screenshots/pdf-assessment.png)
+![PDF Performance Report](pdf-performance.png)
