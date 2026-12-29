@@ -40,3 +40,47 @@ The project combines interactive Power BI dashboards with a CRM-integrated autom
 ## Data Privacy and Confidentiality
 
 This repository is intended solely to demonstrate the technical implementation, analytical methodology and reporting architecture. All proprietary business information, employee records, confidential datasets and organizational identifiers are excluded. Any demonstration data used in this repository is synthetic and intended for illustrative purposes only.
+
+## Project Screenshots
+
+The following screenshots demonstrate the Business Intelligence dashboards and CRM-integrated automated reporting system.
+
+All screenshots contain anonymized branding, fictional employee names and synthetic performance data to maintain business confidentiality.
+
+### 1. Agent Performance Leaderboard
+
+Displays the top five performing agents based on sales performance, alongside bookings, meetings and attendance metrics.
+
+![Agent Performance Leaderboard](screenshots/leaderboard.png)
+
+### 2. Agent Performance Overview
+
+Provides a consolidated view of sales, bookings, attendance, performance targets and overall employee performance.
+
+![Agent Performance Overview](screenshots/overview.png)
+
+### 3. Comparative Performance Analytics
+
+Enables historical performance analysis and head-to-head comparisons between individual agents.
+
+![Performance Comparison](screenshots/comparison.png)
+
+### 4. Meeting Performance Analytics
+
+Tracks total meetings, client meetings, briefings and other meeting activities.
+
+![Meeting Analytics](screenshots/meetings.png)
+
+### 5. CRM-Integrated Reporting Interface
+
+Provides dynamic agent selection, period-based filtering, KPI monitoring and report export functionality.
+
+![CRM Reporting Interface](screenshots/crm-interface.png)
+
+### 6. Automated PDF Performance Report
+
+Demonstrates automated generation of structured performance reports, including booking metrics, meeting performance, target achievement and overall performance assessment.
+
+![PDF Performance Report](screenshots/pdf-performance.png)
+
+![PDF Performance Assessment](screenshots/pdf-assessment.png)
